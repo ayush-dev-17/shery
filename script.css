@@ -1,0 +1,181 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: "Gilroy";
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+#main{
+    height:100vh;
+    width: 100%;
+    /* background-color: #e38484; */
+}
+
+#back{
+    height:100vh;
+    width: 100%;
+    /* background-color: #e38484; */
+}
+
+#back img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    background-position:center;
+    background-size: cover;
+}
+
+#top{
+    pointer-events: none;
+    height:100vh;
+    width: 100%;
+    /* background-color:black; */
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#workingArea{
+    position: relative;
+    height: 100vh;
+    width: 80%;
+    max-width: 1920px;
+    /* background-color:black; */
+    /* border: 2px solid white; */
+    margin: 0 auto;
+}
+
+#nav{
+    width: 100%;
+    /* height:60px; */
+    padding: 40px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* height: 40px; */
+    /* background-color: rgb(237, 5, 5); */
+}
+
+#nav img{
+    /* color: white; */
+    /* background-color: #fff; */
+    height: 40px;
+}
+
+#nleft , #nright{
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+#nleft a{
+    pointer-events: all;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 600px;
+    letter-spacing: 2px;
+    font-family: "Gilroy";
+}
+
+#nright a{
+    pointer-events: all;
+    color: #fff;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 13px;
+    font-weight: 600px;
+    letter-spacing: 2px;
+    font-family: 'Gilroy';
+}
+
+
+#hero{
+    display: flex;
+    position: absolute;
+    top: 50%;
+    left: 0%;
+    transform: translate(-0% , -50%);
+    justify-content: space-between;
+    width: 100%;
+    /* height: 100px; */
+    /* background-color: red; */
+}
+
+#hero #heroleft{
+    min-width: 50%;
+    /* background-color: #6d78f5; */
+    /* height: 100%; */
+    margin-top: 70px;
+}
+
+#heroleft .elem{
+    position: relative;
+    height: 9vw;
+    /* background-color: rgb(169, 121, 121); */
+    overflow: hidden;
+}
+
+#heroleft .elem h1{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    line-height:.9;
+    font-family: 'Kajiro';
+    color: white;
+    font-weight: 100;
+    font-size: 9.1vw;
+    letter-spacing:2px;
+}
+
+#heroleft .elem h1:nth-child(1){
+    top: 0;
+}
+
+
+#heroleft button{
+    pointer-events: all;
+    padding: .8vw 3vw;
+    font-size: 2vw;
+    margin-top: .5vw;
+    font-family: "Kajiro";
+    cursor: pointer;
+}
+
+#hero #heroright{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    width: 17%;
+    /* background-color: #00ffa2; */
+    margin-top: 70px;
+    /* height: 100%; */
+    color: #fff;
+}
+
+#heroright p{
+    font-size: 13px;
+    font-weight: 300;
+    text-align: right;
+    /* margin-bottom: 50px; */
+}
+
+#heroright #imagediv{
+    width: 100%;
+    height: 130px;
+    background-image: url(https://img.freepik.com/free-photo/glad-dark-skinned-woman-with-afro-haircut-recommends-awesome-product-points-up-satisfied-shows-you-perfect-promo-dresssed-red-sweater-isolated-yellow-studio-wall_273609-34578.jpg?w=900&t=st=1698302431~exp=1698303031~hmac=43749359d42f5f11e95e675a470d03c9704099c027114280efdae74251271833);
+    background-size: cover;
+    background-position: center;
+    margin-top: 15px;
+    margin-bottom: 25px;
+}
+
+#heroright p:nth-child(3){
+    margin-bottom: 30px;
+}
